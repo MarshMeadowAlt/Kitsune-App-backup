@@ -1,3 +1,7 @@
+> **Backup/clone of [MarshMeadow/Kitsune-App](https://github.com/MarshMeadow/Kitsune-App)** — mirrored copy for archival; development happens on the original repo.
+
+---
+
 
 # Kitsune App  ![app_logo-playstore-removebg-preview](https://github.com/professorDeveloper/Kitsune-App/assets/108933534/e3e1833d-a6e9-4d8a-848c-6684f9e1feb3)
 <p align="center">
@@ -54,4 +58,3 @@ Kitsune is crafted based on simplistic yet state-of-the-art elegance. It is an [
 ## License
 
 [MIT](https://choosealicense.com/licenses/mit/)
-
