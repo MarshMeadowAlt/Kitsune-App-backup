@@ -1,8 +1,5 @@
-> **Backup/clone of [MarshMeadow/Kitsune-App](https://github.com/MarshMeadow/Kitsune-App) — fork of [professorDeveloper/Kitsune-App](https://github.com/professorDeveloper/Kitsune-App)** — mirrored copy for archival; development happens on the upstream repo.
-
----
-
 > **Backup/clone of [MarshMeadow/Kitsune-App](https://github.com/MarshMeadow/Kitsune-App)** — mirrored copy for archival; development happens on the original repo.
+> **Fork of [professorDeveloper/Kitsune-App](https://github.com/professorDeveloper/Kitsune-App)** — this backup mirrors a fork; development happens on the upstream repo.
 
 ---
 
